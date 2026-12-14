@@ -1,0 +1,10 @@
+{
+  "menuType": "dynamic",
+  "backgroundColor": "#0B1420",
+  "buttonColors": false,
+  "buttonSize": 34,
+  "iconSize": 62,
+  "iconPlacement": "x0 y16",
+  "textSize": 15.5,
+  "textPlacement": "x0 y-32"
+}
